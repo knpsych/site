@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kabir Nigam, MD | Psychiatry and Psychotherapy</title>
+<meta name="description" content="Harvard-trained psychiatrist offering psychotherapy, medication management and ketamine-assisted therapy, with a focus on trauma and mood disorders.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f4ee;--ink:#283228;--soft:#56604f;--deep:#44533f;--on:#f5f4ee;--accent:#d9bd8b;--line:#d8d8cb;--card:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#171c17;--ink:#e8ebe2;--soft:#b3bba9;--deep:#2c382a;--line:#3a4636;--card:#1f261e}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:0.9rem/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(2.5rem,6vw,4.5rem)}
+h2{font-size:clamp(1.9rem,4vw,2.75rem);margin-bottom:1.5rem}
+h3{font-size:1.5rem;margin-bottom:.5rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.w{max-width:68rem;margin-inline:auto;padding-inline:1.5rem}
+section{padding-block:clamp(3.5rem,8vw,5rem);scroll-margin-top:1rem}
+section[aria-label]{padding-top:0}
+nav{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;padding-top:1.25rem;padding-bottom:1.25rem}
+nav a{text-decoration:none}
+nav strong{margin-right:auto;font:1.35rem Newsreader,Georgia,serif}
+.btn{display:inline-block;background:var(--accent);color:#283228;font-weight:600;text-decoration:none;padding:.8rem 1.4rem;border-radius:99px}
+.hero,.dark{background:var(--deep);color:var(--on)}
+.hero{overflow:hidden;position:relative;padding:6rem 0 7rem}
+.hero{text-align:center;background:linear-gradient(var(--bg),var(--card) 40%,var(--bg));color:var(--ink);padding-bottom:13rem}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:55%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320' preserveAspectRatio='none'%3E%3Cpath fill='%23809478' fill-opacity='.2' d='M0 150C240 60 420 70 660 140S1140 190 1440 80V320H0Z'/%3E%3Cpath fill='%23809478' fill-opacity='.26' d='M0 230C300 150 520 170 780 220S1200 160 1440 190V320H0Z'/%3E%3Cpath fill='%23809478' fill-opacity='.34' d='M0 280C260 230 560 300 860 265S1260 240 1440 275V320H0Z'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;-webkit-mask:linear-gradient(transparent,#000 45%,#000 80%,transparent);mask:linear-gradient(transparent,#000 45%,#000 80%,transparent)}
+.hero .w{position:relative;z-index:1}
+.hero h1{max-width:26ch;margin:auto}
+.hero p{max-width:40rem;margin:1.5rem auto 2rem;font-size:1.2rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr));gap:3rem}
+.service{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17rem,100%),1fr));gap:1rem 3rem;padding:2rem 0;border-top:1px solid var(--line)}
+.service p:last-child{grid-column:span 1;color:var(--soft)}
+blockquote{font:clamp(1.6rem,3.5vw,2.3rem)/1.3 Newsreader,Georgia,serif;max-width:30ch;margin-bottom:2rem}
+.dark p{max-width:40rem;margin-bottom:1rem}
+.photo{aspect-ratio:4/5;max-width:24rem;width:100%;object-fit:cover;border-radius:12rem 12rem 8px 8px;background:var(--line);margin-top:0;}
+ul{list-style:none}
+li{padding:.6rem 0;border-bottom:1px solid var(--line)}
+details{margin-top:1.5rem}
+summary{cursor:pointer;font-weight:600}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:2.5rem}
+.box p{max-width:36rem;margin-bottom:1.5rem}
+footer{padding:2rem 0 3rem;color:var(--soft);font-size:.95rem}
+.still{text-align:center}.still h2{max-width:35ch;margin-inline:auto}.still p{max-width:36rem;margin:auto;color:var(--soft)}
+.still.w{max-width:none;background:var(--card);border-block:1px solid var(--line)}
+.art{width:100%;max-width:24rem;height:auto;border-radius:12rem 12rem 8px 8px;align-self:center;justify-self:center}
+</style>
+</head>
+<body>
+<nav class="w" aria-label="Main">
+<strong>Kabir Nigam, MD</strong>
+<a href="#services">Services</a><a href="#about">About</a><a href="#philosophy">Philosophy</a>
+<a class="btn" href="#contact">Request a call</a>
+</nav>
+<main>
+<header class="hero"><div class="w">
+<h1>Who are you, beneath the story you have been carrying?</h1>
+<p>Psychiatry, psychotherapy and spiritual care for trauma and mood disorders, joining modern medicine with contemplative wisdom.</p>
+<a class="btn" href="#contact">Request a 15-minute call</a>
+</div></header>
+
+<section class="w still">
+<h3 class="w">While symptoms deserve relief, and they can also be an invitation. Together we make room for  curiosity, meaning, and compassion. We start with your own experience and follow your lead.</h3>
+</section>
+
+<section id="services" class="w">
+<h2>Paths</h2>
+<div class="service"><h3>Psychotherapy</h3><p>At one level, who we are is the story we tell ourselves; a story that deserves to be honored as our lived truth. Together, we will work to understand the chapters of your story through a psychodynamic, trauma-informed lens. Drawing on approaches such as IFS, ACT, and somatic experiencing, we will explore and process your relationship to the world around you, with the ultimate goal of cultivating acceptance for where you are and where you have come from.</p></div>
+<div class="service"><h3>Medication Management</h3><p>Modern psychopharmacology can be a powerful tool for easing symptoms, especially when those symptoms interfere with the ability to function in an ever-changing world. I specialize in the treatment of mood disorders and take an approach that views medication as a supportive tool, one part of a broader process of healing rather than the sole solution.</p></div>
+<div class="service"><h3>Ketamine-Assisted Therapy</h3><p>At another level, who we are is beyond words. For thousands of years, non-ordinary states of consciousness have served as gateways to a deeper understanding of the self, the world, and the nature of reality. While Western medicine has often separated these experiences from its pursuit of objective truths, leading to incredible scientific discoveries, these states can also offer profound psychological insights. When integrated, they can reshape how we relate to ourselves and others, expanding our understanding of who we are.</p></div>
+</section>
+
+<section id="about" class="w two">
+<img class="photo" src="headshot.jpg" alt="Dr. Kabir Nigam"> 
+<div>
+<h2>I’m Dr. Kabir Nigam</h2>
+<p>I am a Harvard-trained psychiatrist with expertise in treating patients with trauma and mood disorders. I am currently an attending psychiatrist at McLean Hospital on an inpatient unit specializing in the treatment of PTSD and other trauma-spectrum disorders. I work within a psychodynamic framework while employing principles rooted in internal family systems, acceptance and commitment therapy, and somatic experiencing. I have a special interest in the application of psychedelics and other non-ordinary states of consciousness in psychological healing, and incorporate principles from this into my approach to working with patients.</p><br>
+<p>In addition to my formal education, I have spent my life studying Eastern philosophy and spirituality as a means of understanding and integrating healing paths outside of the Western medical model.</p><br>
+<p>I am here to walk alongside you in this wonderful journey of self-discovery and healing. I wish to help you discover where your path leads, and to help you answer this question for yourself.</p>
+</div>
+</section>
+
+<section class="w two" aria-label="Credentials">
+<div><h3>Current Positions</h3><ul>
+<li>Attending Psychiatrist, McLean Hospital Trauma and Dissociative Disorders Unit</li>
+<li>Instructor, Harvard Medical School</li>
+<li>Study Therapist, MDMA for PTSD (McLean Hospital) and Psilocybin for SUD (Brigham and Women’s Hospital)</li>
+</ul></div>
+<div><h3>Education and Training</h3><ul>
+<li>Psychiatry residency, Brigham and Women’s Hospital/Harvard Medical School</li>
+<li>Fellowship in Psychoanalysis, Boston Psychoanalytic Society and Institute</li>
+<li>Certificate in Psychedelic-Assisted Therapy, California Institute for Integral Studies</li>
+<li>Certificate in MDMA-Assisted Psychotherapy, Multidisciplinary Association for Psychedelic Science</li>
+<li>Doctor of Medicine, Virginia Commonwealth University</li>
+<li>Master of Research, Neuropsychopharmacology, Imperial College London</li>
+<li>BS, Neuroscience, University of California Los Angeles</li>
+</ul></div>
+</section>
+
+<section class="w" aria-label="Research">
+<details><summary>Publications</summary><ul>
+<li>Shen M, Campbell D, Kopczynski A, Maddams S, Rosenblum N, <b>Nigam K</b>, Suzuki J. (2025) Ketamine in treating opioid use disorder and opioid withdrawal: a scoping review. <i>Frontiers in Psychiatry.</i></li>
+<li>Schipper S, <b>Nigam K</b>, Piechotta V, Ljuslin M, Beaussant Y, Schwarzer G, Boehlke C. (2024) Psychedelic/entactogen-assisted therapy for treatment of anxiety, depression and existential distress in adult palliative care. <i>Cochrane Library.</i></li>
+<li><b>Nigam K</b>, King IV F, Espi-Forcen F. (2024) Advancing ketamine in the treatment hierarchy for refractory depression. <i>British Journal of Psychiatry.</i></li>
+<li><b>Nigam K</b>, King IV F, Espi-Forcen F. (2024) Ketamine for refractory depression: save the best for last? <i>Journal of Psychopharmacology.</i></li>
+<li>Bouchet L, Sager Z, Yrondi A, <b>Nigam K</b>, Anderson B, Ross S, Petridis P, Beaussant Y. (2024) Older Adults in Psychedelic-Assisted Therapy Trials: A Systematic Review. <i>Journal of Psychopharmacology.</i></li>
+<li>Beaussant Y, Tarbi E, <b>Nigam K</b>, Miner S, Sager Z, Sanders J, Ljuslin M, Guerin B, Thambi P, Tulsky J, Agrawal M. (2023) Acceptability of psilocybin-assisted group therapy in patients with cancer and major depressive disorder: Qualitative analysis. <i>Cancer.</i></li>
+<li><b>Nigam K</b>, Curseen K, Beaussant Y. (2023) Psychedelics and Related Pharmacotherapies as Integrative Medicine for Older Adults in Palliative Care. <i>Clinics of Geriatric Medicine.</i></li>
+<li>Ljuslin M, <b>Nigam K</b>, Sholevar R, Rinaldi A, Schipper S, Cloutier A, Sanders J, King IV F, Beaussant Y. (2022) Psychedelic-Assisted Therapies in Patients with Serious Illness: Opportunities and Challenges. <i>Psychiatric Annals.</i></li>
+<li>Beaussant Y, <b>Nigam K</b>. (2022) Expanding Perspectives on the Potential for Psychedelic-Assisted Therapies to Improve the Experience of Aging. <i>The American Journal of Geriatric Psychiatry.</i></li>
+<li><b>Nigam K</b>, Pandurangi AK. (2021) Do Hallucinogens Have a Role in the Treatment of Addictions? A Review of the Current Literature. <i>SN Comprehensive Clinical Medicine.</i></li>
+</ul></details>
+<details><summary>Presentations</summary><ul>
+<li>Acceptability of Group-Based Psilocybin-Assisted Therapy in Patients with Cancer and Major Depressive Disorder. American Psychiatric Association Annual, San Francisco, 2023</li>
+<li>Psychedelic-Assisted Therapy in Serious Illness. Harvard South Shore Psychiatry Residency Didactics, 2025</li>
+<li>Introduction to Ketamine in Psychiatry. Brigham and Women’s Hospital Outpatient Psychiatry Case Conference, 2024</li>
+<li>Psilocybin-Assisted Therapy for Demoralization in Hospice. Brigham and Women’s Hospital Scholarly Research Series, 2024</li>
+<li>Belief Systems within Psychiatry. Brigham and Women’s Hospital Resident Education Day, 2023</li>
+<li>Psychedelic-Assisted Therapy: Core Principles and Concepts. Suffolk University Department of Psychology, 2023</li>
+<li>Culture-Bound Syndromes. Brigham and Women’s Hospital Resident Education Day, 2022</li>
+<li>Psychedelic-Assisted Therapy and Acceptance and Commitment Therapy. McLean Hospital, 2022</li>
+<li>Psychedelic-Assisted Therapy in Palliative Care. Brigham and Women’s Hospital Resident Education Day, 2021</li>
+</ul></details>
+</section>
+
+<section id="philosophy" class="dark"><div class="w two">
+<svg class="art" viewBox="0 0 400 480" role="img" aria-label="A full moon over misty mountains reflected in still water">
+<rect width="400" height="480" fill="#dfe2d3"/>
+<circle cx="200" cy="130" r="92" fill="#f5f0dc" opacity=".5"/>
+<circle cx="200" cy="130" r="56" fill="#fbf6e4"/>
+<path d="M0 270 90 190l50 45 70-75 100 100 40-35 50 45v60H0Z" fill="#a9b6a0"/>
+<path d="M0 300C70 240 120 250 180 295S310 250 400 280v50H0Z" fill="#7d9079"/>
+<rect y="325" width="400" height="155" fill="#8fa18f"/>
+<path d="M150 345h100M165 368h70M178 392h44M188 417h24" stroke="#fbf6e4" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+</svg>
+<div>
+<blockquote>The complexity of our experience cannot be reduced to a single domain.</blockquote>
+<p>Healing is a multidimensional process that involves compassionate care for our body, mind, and spirit through careful inquiry and intentional exploration. While medications can help treat symptoms when functionality is at stake, healing comes from investigation rather than mitigation. While pain is an unavoidable part of the human condition, insight into the nature of our experience can influence the degree to which we suffer.</p>
+<p>Likewise, self-inquiry is not limited to a single tradition. Processing your life experience within a psychological framework is a key part of this work, making sense of it in a way that fosters acceptance rather than avoidance. Utilizing knowledge rooted in spiritual traditions, I strive to simultaneously explore self-limiting belief systems and constructs that constrain our experience of the world, and in doing so, learning how to build a richer and more fulfilling life that is true to who we are.</p>
+</div>
+</div></section>
+
+<section id="contact" class="w"><div class="box">
+<h2>Begin Where You Are</h2>
+<p>A 15-minute phone call is a chance for us to learn more about each other. If you feel inclined, share a bit about yourself and your goals so that I can best support you.</p>
+<!-- Replace REPLACE-WITH-FORM-LINK with your HIPAA-compliant intake form URL -->
+<a class="btn" href="https://forms.gle/tz11Wkep8mjojVQQ9">Request a call</a>
+</div></section>
+</main>
+<footer class="w">
+<p>This practice does not provide emergency care. In an emergency, call 911. For suicidal thoughts or emotional crisis, call or text 988.</p>
+<p>© 2026 Kabir Nigam, MD</p>
+</footer>
+</body>
+</html>
